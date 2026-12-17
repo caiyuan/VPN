@@ -41,7 +41,7 @@ sudo snap install v2raya
 
 ~
 
-- IP [*`Test 1`*](http://ip111.cn) [*`Test 2`*](http://ip125.com/)
+- IP [*`Test`*](http://ip125.com/)
 
 ~
 
